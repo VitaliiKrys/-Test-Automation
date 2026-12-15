@@ -1,0 +1,20 @@
+{
+  "name": "laboratorna-8-variant9",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:variant9": "playwright test variant9.spec.ts",
+    "test:parallel": "playwright test --workers=4 --repeat-each=5",
+    "test:list": "playwright test --list",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "measure": "node scripts/measure.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "@faker-js/faker": "9.6.0",
+    "typescript": "5.8.3",
+    "@types/node": "22.13.10"
+  }
+}

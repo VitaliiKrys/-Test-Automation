@@ -1,0 +1,52 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> laboratorna-8-variant9@1.0.0 measure
+> node scripts/measure.mjs
+
+Test specs
+getByPlaceholder('Username') 0
+getByTestId('username') 0
+locator('.inventory_item') 0
+Page objects
+getByPlaceholder('Username') 1
+getByTestId('username') 0
+locator('.inventory_item') 1
+Original counts: {
+  "before": {
+    "lab6": {
+      "specs": {
+        "username_placeholder": 1,
+        "username_testid": 2,
+        "inventory_card": 4
+      },
+      "all_root_ts": {
+        "username_placeholder": 1,
+        "username_testid": 3,
+        "inventory_card": 5
+      }
+    },
+    "lab7": {
+      "specs": {
+        "username_placeholder": 0,
+        "username_testid": 0,
+        "inventory_card": 0
+      },
+      "all_root_ts": {
+        "username_placeholder": 0,
+        "username_testid": 0,
+        "inventory_card": 0
+      }
+    }
+  },
+  "after_specs": {
+    "username_placeholder": 0,
+    "username_testid": 0,
+    "inventory_card": 0
+  },
+  "after_pages": {
+    "username_placeholder": 1,
+    "username_testid": 0,
+    "inventory_card": 1
+  }
+}
+

@@ -1,0 +1,41 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> laboratorna-8-variant9@1.0.0 test:list
+> playwright test --list
+
+Listing tests:
+  [setup] › auth.setup.ts:4:6 › standard user authentication
+  [chromium] › sauce/checkout.spec.ts:3:5 › complete order
+  [chromium] › sauce/checkout.spec.ts:9:5 › missing last name
+  [chromium] › sauce/inventory.spec.ts:2:5 › six products
+  [chromium] › sauce/inventory.spec.ts:5:5 › add product
+  [chromium] › sauce/inventory.spec.ts:10:5 › remove product
+  [chromium] › sauce/inventory.spec.ts:16:5 › price sort ascending
+  [chromium] › sauce/inventory.spec.ts:23:5 › find product after sort
+  [chromium] › sauce/login.spec.ts:3:5 › valid login
+  [chromium] › sauce/login.spec.ts:12:8 › invalid login: locked out
+  [chromium] › sauce/login.spec.ts:12:8 › invalid login: do not match
+  [chromium] › sauce/login.spec.ts:12:8 › invalid login: Username is required
+  [chromium] › sauce/totals.spec.ts:10:9 › Totals: 1 › subtotal and tax
+  [chromium] › sauce/totals.spec.ts:10:9 › Totals: 3 › subtotal and tax
+  [chromium] › sauce/variant9.spec.ts:3:5 › variant 9: purchase two products
+  [chromium] › sauce/variant9.spec.ts:10:5 › variant 9: missing first name
+  [chromium] › sauce/variant9.spec.ts:17:7 › variant 9: custom cart › remove one item and finish
+  [internet] › internet/dialogs.spec.ts:3:5 › Alert
+  [internet] › internet/dialogs.spec.ts:7:5 › Confirm cancel
+  [internet] › internet/dialogs.spec.ts:10:5 › Prompt
+  [internet] › internet/dynamic.spec.ts:2:5 › Dynamic loading
+  [internet] › internet/dynamic.spec.ts:8:5 › Enable input
+  [internet] › internet/dynamic.spec.ts:15:5 › Disable input
+  [internet] › internet/files.spec.ts:4:5 › Upload
+  [internet] › internet/files.spec.ts:8:5 › Download
+  [internet] › internet/forms.spec.ts:2:5 › Dropdown
+  [internet] › internet/forms.spec.ts:7:5 › Checkboxes
+  [internet] › internet/forms.spec.ts:12:5 › Slider
+  [internet] › internet/tables.spec.ts:3:5 › Row count
+  [internet] › internet/tables.spec.ts:4:5 › Find Conway
+  [internet] › internet/tables.spec.ts:8:5 › Sort last names
+  [internet] › internet/tables.spec.ts:13:5 › Sum due
+  [internet] › internet/windows-frames.spec.ts:2:5 › New window
+  [internet] › internet/windows-frames.spec.ts:9:5 › Iframe editor
+Total: 34 tests in 12 files

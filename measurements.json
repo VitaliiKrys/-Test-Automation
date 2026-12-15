@@ -1,0 +1,38 @@
+{
+  "before": {
+    "lab6": {
+      "specs": {
+        "username_placeholder": 1,
+        "username_testid": 2,
+        "inventory_card": 4
+      },
+      "all_root_ts": {
+        "username_placeholder": 1,
+        "username_testid": 3,
+        "inventory_card": 5
+      }
+    },
+    "lab7": {
+      "specs": {
+        "username_placeholder": 0,
+        "username_testid": 0,
+        "inventory_card": 0
+      },
+      "all_root_ts": {
+        "username_placeholder": 0,
+        "username_testid": 0,
+        "inventory_card": 0
+      }
+    }
+  },
+  "after_specs": {
+    "username_placeholder": 0,
+    "username_testid": 0,
+    "inventory_card": 0
+  },
+  "after_pages": {
+    "username_placeholder": 1,
+    "username_testid": 0,
+    "inventory_card": 1
+  }
+}
