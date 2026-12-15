@@ -1,0 +1,16 @@
+{
+  "name": "laboratorna-7-variant9",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:variant": "playwright test variant9.spec.ts",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.1",
+    "typescript": "^5.8.2",
+    "@types/node": "^22.0.0"
+  }
+}
